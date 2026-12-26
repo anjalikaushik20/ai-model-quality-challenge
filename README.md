@@ -1,3 +1,26 @@
+# Solution by Anjali Kaushik
+
+This fork holds my solutions to a two-task hiring challenge. The original brief follows below, unchanged.
+
+| Task | Solution | Summary |
+|---|---|---|
+| 1. Performance UI | [`performance_analyzer/`](performance_analyzer/) ([live demo](https://huggingface.co/spaces/anjali209/Perf-Analyze)) | Gradio app that turns `.xlsx` performance sweeps into a go/no-go view for customers and a diagnostic view for engineers. New sweeps can be uploaded and compared. |
+| 2. Benchmark pruning | [`custom_pruner/`](custom_pruner/) | Selects small subsets of three LLM benchmarks using difficulty strata and spectral clustering of text embeddings. |
+
+Task 2 results, from the saved validation reports:
+
+| Benchmark | Full size | Pruned size | Mean absolute error | Model ranking kept |
+|---|---|---|---|---|
+| LiveCodeBench | 315 | 72 (22.9%) | 0.078 | Yes, 3 models |
+| AA-LCR | 100 | 24 (24.0%) | 0.102 | Yes, 3 models |
+| MMMU | 360 | 42 (11.7%) | 0.004 | Not applicable, 1 model |
+
+Written handouts: [Part A](custom_pruner/HANDOUT%20A.pdf), [Part B](custom_pruner/HANDOUT%20B.pdf). Slides: [benchmark pruning presentation](custom_pruner/Benchmark_Pruning_Presentation.pptx).
+
+Everything else in the repository (the task specs, `perf_data.zip` and `Evals/`) is the challenge's original material.
+
+---
+
 # AI Engineer — Model Quality & Performance Challenge
 
 Welcome, and thanks for taking the time. This challenge has two independent tasks.

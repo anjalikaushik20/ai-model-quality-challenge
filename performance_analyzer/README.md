@@ -35,6 +35,12 @@ source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
+The commands above use the Hugging Face Space, which includes the `dataset/` folder. The copy of the app in the GitHub challenge fork does not. To run that copy, first unpack the challenge data from inside `performance_analyzer/` (this gives 77 sweep files instead of 38):
+
+```bash
+unzip -j ../perf_data.zip '*.xlsx' -d dataset
+```
+
 `requirements.txt` packages:
 
 ```
